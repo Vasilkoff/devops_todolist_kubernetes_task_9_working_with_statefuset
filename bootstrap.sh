@@ -16,7 +16,7 @@ kubectl rollout status statefulset/mysql -n mysql --timeout=600s
 kubectl apply -f .infrastructure/namespace.yml
 kubectl apply -f .infrastructure/secret.yml
 kubectl apply -f .infrastructure/dbSecret.yml
-kubectl apply -f .infrastructure/confgiMap.yml
+kubectl apply -f .infrastructure/configMap.yml
 kubectl apply -f .infrastructure/pv.yml
 kubectl apply -f .infrastructure/pvc.yml
 kubectl apply -f .infrastructure/deployment.yml
